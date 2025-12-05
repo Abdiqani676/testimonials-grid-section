@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <title>Frontend Mentor | testimonials-grid-section</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; grid-column: span 4;}
+    .attribution a { color: hsl(228, 45%, 44%); }
+
+    *{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+
+}
+body {
+    font-family: "Barlow Semi Condensed", sans-serif;
+    background-color: #f5f3f7;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+    font-size: 13px;
+    font-weight: 500;
+
+}
+.main{
+    background-color: hsl(214, 17%, 92%);
+    height: 80vh;
+    width: 70vw;
+    padding:5rem;
+    
+    margin-left: 12rem;
+    margin-top: 5rem;
+    display: grid;
+    grid-template-columns:repeat(4,1fr);
+    grid-template-rows: repeat(4,1fr);
+    font-size: 13px;
+    gap: 20px;
+    font-weight: 500;
+    box-shadow: 10px 10px 5px hsl(214, 17%, 92%);
+    
+}
+.Daniel{
+    display: flex;
+    flex-direction: column;
+    row-gap: 12px;
+    background-color: hsl(263, 55%, 52%);
+    padding: 1.3rem;
+    border-radius: 0.5rem;
+    grid-column: 1/span 2;
+    grid-row: 1;
+}
+.Daniel small{
+    color:hsl(264, 82%, 80%);
+
+}
+.profile{
+    display: flex;
+    flex-direction: row;
+    column-gap: 12px;
+}
+.profile img{
+    border-radius: 100%;
+    width: 1.7rem;
+    height: 1.7rem;
+    border: 1px solid hsl(264, 82%, 80%);
+
+
+}
+small{
+    font-size: 10px;
+    
+
+}
+.content h4,h5{
+    font-weight: 600;
+    color: hsl(0, 0%, 100%);
+
+    
+}
+.content{
+    display: flex;
+    flex-direction: column;
+    row-gap: 15px;
+
+}
+.Jonathan{
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+    background-color: hsl(217, 19%, 35%);
+    padding: 1.3rem;
+    border-radius: 0.5rem;
+    grid-column: 3;
+    grid-row: 1;
+
+}
+
+.Jonathan small{
+    color:hsl(0, 0%, 81%);
+}
+.Jonathan small:nth-child(2){
+    color:hsl(214, 17%, 92%);
+
+}
+
+.Jeanette{
+        display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+    background-color: hsl(0, 0%, 100%);
+    padding: 1.3rem;
+    border-radius: 0.5rem;
+    grid-column: 1;
+    grid-row: 2;
+
+}
+.Jeanette small{
+    color:hsl(224, 10%, 45%)
+
+}
+.Jeanette h5,.Jeanette h4{
+    color:hsl(224, 10%, 45%);
+    font-weight: 600;
+
+}
+
+.Patrick{
+
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+    background-color: hsl(219, 29%, 14%);
+    padding: 1.3rem;
+    border-radius: 0.5rem;
+    grid-column: 2/span 2;
+    grid-row: 2;
+
+
+}
+.Kira{
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+    background-color: hsl(0, 0%, 100%);
+    padding: 1.3rem;
+    border-radius: 0.5rem;
+    grid-column: 4;
+    grid-row: 1/span 2;
+
+}
+
+.Patrick small{
+    color: hsl(0, 0%, 81%);
+}
+
+.Kira small{
+    
+    color: hsl(0, 0%, 81%);
+    font-weight: 600;
+    
+}
+.Kira h4,.Kira h5{
+        color:hsl(224, 10%, 45%);
+
+}
+h4{
+    font-weight: 600;
+}
+@media (max-width: 375px) {
+
+    body {
+        padding: 1rem;
+        justify-content: center;
+    }
+
+    .main {
+        height: auto;
+        width: 18rem;
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(auto-fill,250px);
+        column-gap: 10px;
+        padding: 2rem;
+
+    }
+    .Daniel{grid-column: 1;grid-row: 1/span 2;}
+    .Jonathan{grid-column: 1;grid-row: 3;}
+    .Jeanette{grid-column: 1;grid-row: 4;}
+    .Patrick{grid-column: 1;grid-row: 5/span 2;}
+    .Kira{grid-column: 1;grid-row: 7/span 2;}
+
+}
+  </style>
+</head>
+<body>
+    <div class="main">
+        <Section class="Daniel">
+            <div class="profile">
+                <img src="./images/image-daniel.jpg" alt="">
+                <div>
+                <h5>Daniel Clifford</h5>
+                <small>Verified Graduate</small>
+                </div>
+
+            </div>
+            <div class="content">
+                <h4>
+                I received a job offer mid-course, and the subjects I learned were current, if not more so, 
+                in the company I joined. I honestly feel I got every penny’s worth.
+                </h4>
+
+                <small>
+                    “ I was an EMT for many years before I joined the bootcamp. I’ve been looking to make a 
+                transition and have heard some people who had an amazing experience here. I signed up 
+                for the free intro course and found it incredibly fun! I enrolled shortly thereafter. 
+                The next 12 weeks was the best - and most grueling - time of my life. Since completing 
+                the course, I’ve successfully switched careers, working as a Software Engineer at a VR startup. ”
+                </small>
+            </div>
+
+        </Section>
+
+
+
+        <!-- Jonathan Walters -->
+          <Section class="Jonathan">
+            <div class="profile">
+                <img src="./images/image-jonathan.jpg" alt="">
+                <div>
+                <h5>Jonathan Walters</h5>
+                <small>Verified Graduate</small>
+                </div>
+
+            </div>
+            <div class="content">
+                <h4>The team was very supportive and kept me motivated</h4>
+
+                <small>
+                    
+                    “ I started as a total newbie with virtually no coding skills. I now work as a mobile engineer 
+                    for a big company. This was one of the best investments I’ve made in myself. ”
+
+    
+                </small>
+            </div>
+
+        </Section>
+
+
+               <!-- Jeanette Harmon -->
+          <Section class="Jeanette">
+            <div class="profile">
+                <img src="./images/image-jeanette.jpg" alt="">
+                <div>
+                <h5>Jeanette Harmon</h5>
+                <small>Verified Graduate</small>
+                </div>
+
+            </div>
+            <div class="content">
+                <h4>An overall wonderful and rewarding experience</h4>
+
+                <small>
+                    “ Thank you for the wonderful experience! I now have a job I really enjoy, and make a good living 
+                    while doing something I love. ”
+    
+                </small>
+            </div>
+
+        </Section>
+
+
+
+
+                       <!-- Patrick Abrams -->
+          <Section class="Patrick">
+            <div class="profile">
+                <img src="./images/image-patrick.jpg" alt="">
+                <div>
+                <h5>Jeanette Harmon</h5>
+                <small>Verified Graduate</small>
+                </div>
+
+            </div>
+            <div class="content">
+                <h4> 
+                    Awesome teaching support from TAs who did the bootcamp themselves. Getting guidance from them and 
+                    learning from their experiences was easy.</h4>
+
+                <small>
+                    “ The staff seem genuinely concerned about my progress which I find really refreshing. The program 
+                    gave me the confidence necessary to be able to go out in the world and present myself as a capable 
+                    junior developer. The standard is above the rest. You will get the personal attention you need from 
+                    an incredible community of smart and amazing people. ”
+    
+                </small>
+            </div>
+
+        </Section>
+
+
+
+                         <!-- Kira Whittle -->
+          <Section class="Kira">
+            <div class="profile">
+                <img src="./images/image-kira.jpg" alt="">
+                <div>
+                <h5>Kira Whittle</h5>
+                <small>Verified Graduate</small>
+                </div>
+
+            </div>
+            <div class="content">
+                <h4>Such a life-changing experience. Highly recommended!</h4>
+
+                <small>
+                    “ Before joining the bootcamp, I’ve never written a line of code. I needed some structure from 
+                    professionals who can help me learn programming step by step. I was encouraged to enroll by a former 
+                    student of theirs who can only say wonderful things about the program. The entire curriculum and staff 
+                    did not disappoint. They were very hands-on and I never had to wait long for assistance. The agile team 
+                    project, in particular, was outstanding. It took my learning to the next level in a way that no tutorial 
+                    could ever have. In fact, I’ve often referred to it during interviews as an example of my developent 
+                    experience. It certainly helped me land a job as a full-stack developer after receiving multiple offers. 
+                    100% recommend! ”
+    
+                </small>
+            </div>
+
+        </Section>
+
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Abdikani Farah</a>.
+  </div>
+  </div>
+</body>
+</html>
